@@ -1,0 +1,1 @@
+CopyRight @Ateeq ur rahman Dauzai
